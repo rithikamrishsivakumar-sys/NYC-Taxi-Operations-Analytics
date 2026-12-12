@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.pem
+
+# Large datasets
+*.parquet
+data/raw/*.csv
+data/processed/
+
+# Temporary files
+.idea/
+*.log
